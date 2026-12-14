@@ -3,6 +3,8 @@
   "target": {
     "namespace": "android_app",
     "package_name": "com.soupytag.app",
-    "sha256_cert_fingerprints": ["INSERT_YOUR_SHA256_FINGERPRINT_HERE"]
+    "sha256_cert_fingerprints": [
+      "7E:A9:33:6D:1A:A5:09:9B:3B:27:ED:C4:A5:81:E2:1E:FD:FE:82:89:4C:66:2B:E2:E8:83:38:B1:DE:60:CE:73"
+    ]
   }
 }]
